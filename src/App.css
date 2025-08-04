@@ -1,0 +1,26 @@
+.carousel > div {
+  background-color: rgb(247, 117, 11);
+  min-width: 200px;
+  height: 200px;
+  border: 1px solid gray;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: white;
+  justify-content: center;
+}
+.carousel {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  overflow-x: auto; /*for horizontal bar*/
+  width: 80%;
+  margin: auto;
+  margin-top: 2rem;
+  scrollbar-width: none; /*firefox**/
+}
+.carousel::-webkit-scrollbar {
+  /** chrome & safari hide*/
+  display: none;
+}
